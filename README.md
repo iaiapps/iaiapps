@@ -17,30 +17,6 @@ Full Stack Developer based in Jember, East Java. I build complete digital system
 
 ---
 
-## Featured Projects
-
-| Project                                                             | Description                                                    | Stack           |
-| ------------------------------------------------------------------- | -------------------------------------------------------------- | --------------- |
-| [PPDB SDIT Harum](https://github.com/iaiapps/ppdbv4)                | Online student enrollment system for Islamic elementary school | Laravel, JS     |
-| [Sister SDIT](https://github.com/iaiapps/sister-sdit)               | Academic information webapps for daily school for SDIT         | Laravel, Blade  |
-| [Sister SDIT Mobile](https://github.com/iaiapps/sister-sdit-mobile) | Android academic information app for daily school use          | Vue.js, Cordova |
-| [Al-Matsurat](https://github.com/iaiapps/matsuratapk)               | Offline morning & evening adhkar reading app                   | HTML, CSS       |
-
----
-
-## Confidential Client Projects
-
-| Project              | Description                                              | Stack          |
-| -------------------- | -------------------------------------------------------- | -------------- |
-| Bimbel RBM Cendekia  | Bimbel management system (attendance, payments, reports) | Laravel, Blade |
-| Web Percepatan Kitab | Islamic boarding school book reading tracker             | JavaScript     |
-| Saung Exam Premium   | Exam platform for schools                                | Vue.js         |
-| Rapor SKL            | School report card system                                | Blade          |
-| My Class Journal     | Class journal system                                     | Blade          |
-| Setoran Hafalan      | Quran memorization tracker                               | Blade          |
-
----
-
 ## Get in Touch
 
 - Portfolio: [iaiapps.github.io](https://iaiapps.github.io)
